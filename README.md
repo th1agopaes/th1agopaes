@@ -149,6 +149,14 @@
 | 🎓 [ifmt-engenharia-computacao](https://github.com/th1agopaes/ifmt-engenharia-computacao) | Caderno da faculdade: plano de cada disciplina, anotações e exercícios, por semestre |
 | ⚙️ [dotfiles](https://github.com/th1agopaes/dotfiles) | Meu ambiente reproduzível: WSL 2, Zsh, Git assinado, instalação testada na CI |
 
+### 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/th1agopaes/th1agopaes/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/th1agopaes/th1agopaes/output/snake.svg">
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/th1agopaes/th1agopaes/output/snake.svg">
+</picture>
+
 ---
 
 <div align="center">
