@@ -1,12 +1,14 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="春 · Haru" width="100%">
+
 # 春 · Olá, eu sou o Thiago
 
 **Estudante de Engenharia da Computação no IFMT** · aprendendo computação do zero, na prática, e publicando tudo aqui
 
-[![Jornada Dev](https://img.shields.io/badge/Jornada_Dev-minicursos-cba6f7?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=cba6f7)](https://github.com/th1agopaes/jornada-dev)
-[![Faculdade](https://img.shields.io/badge/IFMT-caderno_da_faculdade-89b4fa?style=for-the-badge&labelColor=1e1e2e&logo=bookstack&logoColor=89b4fa)](https://github.com/th1agopaes/ifmt-engenharia-computacao)
-[![Dotfiles](https://img.shields.io/badge/dotfiles-meu_ambiente-a6e3a1?style=for-the-badge&labelColor=1e1e2e&logo=gnubash&logoColor=a6e3a1)](https://github.com/th1agopaes/dotfiles)
+[![Jornada Dev](https://img.shields.io/badge/Jornada_Dev-minicursos-a6e3a1?style=for-the-badge&labelColor=1e1e2e&logo=github&logoColor=a6e3a1)](https://github.com/th1agopaes/jornada-dev)
+[![Faculdade](https://img.shields.io/badge/IFMT-caderno_da_faculdade-94e2d5?style=for-the-badge&labelColor=1e1e2e&logo=bookstack&logoColor=94e2d5)](https://github.com/th1agopaes/ifmt-engenharia-computacao)
+[![Dotfiles](https://img.shields.io/badge/dotfiles-meu_ambiente-d4b26a?style=for-the-badge&labelColor=1e1e2e&logo=gnubash&logoColor=d4b26a)](https://github.com/th1agopaes/dotfiles)
 
 </div>
 
@@ -91,14 +93,10 @@
 | 🎓 [ifmt-engenharia-computacao](https://github.com/th1agopaes/ifmt-engenharia-computacao) | Caderno da faculdade: plano de cada disciplina, anotações e exercícios, por semestre |
 | ⚙️ [dotfiles](https://github.com/th1agopaes/dotfiles) | Meu ambiente reproduzível: WSL 2, Zsh, Git assinado, instalação testada na CI |
 
-### 🎮 Fora do código
-
-Quando não estou programando, estou explorando Teyvat em [Genshin Impact](https://genshin.hoyoverse.com/) ou viajando pelo Expresso Astral em [Honkai: Star Rail](https://hsr.hoyoverse.com/).
-
 ---
 
 <div align="center">
 
-<sub>Commits assinados · <a href="https://www.conventionalcommits.org/pt-br/v1.0.0/">Conventional Commits</a> · paleta <a href="https://catppuccin.com/">Catppuccin Mocha</a></sub>
+<sub>Commits assinados · <a href="https://www.conventionalcommits.org/pt-br/v1.0.0/">Conventional Commits</a> · paleta <a href="https://catppuccin.com/">Catppuccin Mocha</a> com acento Frieren</sub>
 
 </div>
